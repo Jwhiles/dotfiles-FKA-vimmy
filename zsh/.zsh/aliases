@@ -24,6 +24,7 @@ alias f='jj git fetch'
 alias a='jj bookmark advance'
 alias rom="jj rebase -o 'trunk()'"
 
+alias skg="skeptigraph"
 alias sk="npx @oxide/skepsis"
 
 clog() {
