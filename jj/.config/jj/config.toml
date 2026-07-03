@@ -31,5 +31,6 @@ committer_date(after:"1 month ago")
 default-command = "log-recent"
 
 [remotes.origin]
-auto-track-bookmarks = "*"
+auto-track-created-bookmarks = "*"
+# auto-track-bookmarks = "*"
 
