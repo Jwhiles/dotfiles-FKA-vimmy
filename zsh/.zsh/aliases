@@ -27,6 +27,9 @@ alias rom="jj rebase -o 'trunk()'"
 alias skg="skeptigraph"
 alias sk="npx @oxide/skepsis"
 
+alias nvim="hx"
+alias vim="hx"
+
 clog() {
   obsidian daily:append content="$(date +%H:%M) $*"
 }
