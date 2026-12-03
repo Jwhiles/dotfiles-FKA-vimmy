@@ -19,3 +19,5 @@ echo "stowing dig"
 stow dig
 echo "stowing jj"
 stow jj
+echo "stowing helix"
+stow helix

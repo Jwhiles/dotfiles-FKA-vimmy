@@ -1,0 +1,54 @@
+[editor]
+auto-format = true
+
+line-number = "relative"
+scroll-lines = 1
+auto-pairs = false
+default-yank-register = "+"
+
+
+[editor.cursor-shape]
+normal = "block"
+select = "block"
+
+[editor.file-picker]
+hidden = true
+
+[editor.lsp]
+display-messages = true
+
+[keys.normal]
+g = { a = "code_action" } # Maps `ga` to show possible code actions
+"ret" = ["move_line_down", "goto_first_nonwhitespace"] # Maps the enter key to move to start of next line
+"*" = ["move_prev_word_start", "move_next_word_end", "search_selection", "search_next"]
+C-g = ":sh tmux popup -d \"#{pane_current_path}\" -xC -yC -w60% -h60% -E lazygit"
+
+# I didn't feel like learning a different way
+# to go to the beginning/end of a line so
+# I remapped ^ and $
+"^" = "goto_first_nonwhitespace"
+"$" = "goto_line_end"
+
+[keys.select]
+"^" = "goto_first_nonwhitespace"
+"$" = "goto_line_end"
+
+
+
+[keys.normal.space]
+e = [
+  ':sh rm -f /tmp/unique-file-h21a434',
+  ':insert-output yazi "%{buffer_name}" --chooser-file=/tmp/unique-file-h21a434',
+  ':sh printf "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+  ':open %sh{cat /tmp/unique-file-h21a434}',
+  ':redraw',
+]
+# I write a lot of text so I need to constantly reflow,
+# and missed vim's `gq` shortcut
+l = ":reflow"
+
+[keys.insert]
+
+
+
+
